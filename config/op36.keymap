@@ -18,6 +18,8 @@
             bindings = <&en_ru>;
             key-positions = <34 31>;
             layers = <3>;
+            timeout-ms = <300>;
+            require-prior-idle-ms = <300>;
         };
 
         esc {
