@@ -12,6 +12,8 @@
             bindings = <&ru_en>;
             key-positions = <31 34>;
             layers = <0>;
+            timeout-ms = <300>;
+            require-prior-idle-ms = <300>;
         };
 
         enru {
@@ -107,6 +109,8 @@
             #binding-cells = <0>;
             bindings = <&kp LS(LALT) &to 3>;
             label = "RU_EN";
+            wait-ms = <300>;
+            tap-ms = <300>;
         };
 
         en_ru: en_ru {
@@ -114,6 +118,8 @@
             #binding-cells = <0>;
             bindings = <&kp LS(LALT) &to 0>;
             label = "EN_RU";
+            wait-ms = <300>;
+            tap-ms = <300>;
         };
 
         ru7: ru7 {
